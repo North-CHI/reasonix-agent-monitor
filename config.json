@@ -1,0 +1,10 @@
+{
+  "refresh_interval": 2,
+  "thinking_timeout": 8,
+  "active_timeout": 300,
+  "session_paths": [
+    "%APPDATA%/reasonix/projects"
+  ],
+  "show_notifications": true,
+  "minimize_to_tray": true
+}
